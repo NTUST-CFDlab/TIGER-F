@@ -41,8 +41,8 @@ Prof. Ming-Jyh Chern, Dedy Zulhidayat Noor, Zi-Hsuan Wei, Jing-Ming Chen, Desta 
 
 If you use TIGER-F in your research, please cite relevant publications such as:
 
-- [Hailu et al., 2026 – VIV energy harvesting of a circular cylinder using a rotating control rod] (https://doi.org/10.1063/5.0357087)
-- [Hailu et al., 2026 – Wake dynamics of a rotating cylinder undergoing VIV in turbulent flow] (https://doi.org/10.1063/5.0333514)
+- [Hailu et al., 2026 – VIV energy harvesting of a circular cylinder using a rotating control rod](https://doi.org/10.1063/5.0357087)
+- [Hailu et al., 2026 – Wake dynamics of a rotating cylinder undergoing VIV in turbulent flow](https://doi.org/10.1063/5.0333514)
 - [Hailu et al., 2026 – VIV energy harvesting using a spinning cylinder](https://doi.org/10.1016/j.apor.2025.104914)
 - [Suprianto et al., 2025 – An enhanced analytical-based geometry processor](https://doi.org/10.1016/j.compfluid.2025.106602)
 - [Chern et al., 2025 – Passive FSI with airfoils](https://doi.org/10.1016/j.jfluidstructs.2024.104255)
